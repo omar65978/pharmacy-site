@@ -6,6 +6,16 @@ An Arabic-first, responsive pharmacy website built with **React, TypeScript, and
 
 > **Scope:** This is a catalog and inquiry interface, not an online checkout or inventory-management system. It does not process payments, reserve stock, confirm purchases, or automatically validate prescriptions. Catalog prices and listings are reference data, not verified pharmacy stock or current selling prices. Medicine information is not medical advice.
 
+## Screenshots
+
+The live site on desktop: the search, the result list and the WhatsApp inquiry basket.
+
+![Pharmacy catalogue home page](docs/screenshots/catalogue-home.png)
+
+A single medicine page, generated at build time for every medicine in the catalog.
+
+![Medicine detail page](docs/screenshots/medicine-page.png)
+
 ## Features
 
 - Responsive Arabic interface with right-to-left layout.
