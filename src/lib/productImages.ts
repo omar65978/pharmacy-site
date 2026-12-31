@@ -87,6 +87,122 @@ export const FEATURED_PHOTOS: Record<string, ProductPhoto> = {
     src: '/images/medicines/strepsils-cool-16.webp',
     sourcePage: 'https://egyptdwa.com/m/27563',
   },
+  "FEROGLOBIN 30 CAPS.": {
+    src: '/images/medicines/feroglobin-30-caps.webp',
+    sourcePage: 'https://egyptdwa.com/m/4811',
+  },
+  "ZYRTEC 0.1% SYRUP 100ML": {
+    src: '/images/medicines/zyrtec-0-1-syrup-100ml.webp',
+    sourcePage: 'https://egyptdwa.com/m/30063',
+  },
+  "MEBO 0.25% HERBAL AND NATURAL OINT. 15 GM": {
+    src: '/images/medicines/mebo-0-25-herbal-and-natural-oint-15-gm.webp',
+    sourcePage: 'https://egyptdwa.com/m/22424',
+  },
+  "BURNASORES 0.25% OINT. 15 GM": {
+    src: '/images/medicines/burnasores-0-25-oint-15-gm.webp',
+    sourcePage: 'https://egyptdwa.com/m/15563',
+  },
+  "SVR CLAIRIAL CREME 10 - 40 ML": {
+    src: '/images/medicines/svr-clairial-creme-10-40-ml.webp',
+    sourcePage: 'https://egyptdwa.com/m/27749',
+  },
+  "DUCRAY ANAPHASE CONDITIONER 200 ML": {
+    src: '/images/medicines/ducray-anaphase-conditioner-200-ml.webp',
+    sourcePage: 'https://egyptdwa.com/m/17920',
+  },
+  "LIPIKAR BAUME (BALM) AP+ 200 ML": {
+    src: '/images/medicines/lipikar-baume-balm-ap-200-ml.webp',
+    sourcePage: 'https://egyptdwa.com/m/21877',
+  },
+  "EFFACLAR DUO(+) CREAM 40 ML": {
+    src: '/images/medicines/effaclar-duo-cream-40-ml.webp',
+    sourcePage: 'https://egyptdwa.com/m/18091',
+  },
+  "LACTULOSE HEK 65% SYRUP 120ML": {
+    src: '/images/medicines/lactulose-hek-65-syrup-120ml.webp',
+    sourcePage: 'https://egyptdwa.com/m/21546',
+  },
+  "DUPHALAC 667GM/L SYRUP 20 SACHETS*15 ML": {
+    src: '/images/medicines/duphalac-667gm-l-syrup-20-sachets-15-ml.webp',
+    sourcePage: 'https://egyptdwa.com/m/17961',
+  },
+  "ENEMACORT RETENTION 0.02 MG/ML 4 ENEMA": {
+    src: '/images/medicines/enemacort-retention-0-02-mg-ml-4-enema.webp',
+    sourcePage: 'https://egyptdwa.com/m/18316',
+  },
+  "FORXIGA 10 MG 28 TABS.": {
+    src: '/images/medicines/forxiga-10-mg-28-tabs.webp',
+    sourcePage: 'https://egyptdwa.com/m/19361',
+  },
+  "INVOKANA 100 MG 30 F.C. TABS.": {
+    src: '/images/medicines/invokana-100-mg-30-f-c-tabs.webp',
+    sourcePage: 'https://egyptdwa.com/m/20920',
+  },
+  "TRAJENTA 5 MG 30 TABS.": {
+    src: '/images/medicines/trajenta-5-mg-30-tabs.webp',
+    sourcePage: 'https://egyptdwa.com/m/28383',
+  },
+  "BYETTA 10MCG SOL. FOR INJ. PREFILLED PEN": {
+    src: '/images/medicines/byetta-10mcg-sol-for-inj-prefilled-pen.webp',
+    sourcePage: 'https://egyptdwa.com/m/15591',
+  },
+  "VICTOZA 18MG/3 ML 2 PRE-FILLED PEN S.C.": {
+    src: '/images/medicines/victoza-18mg-3-ml-2-pre-filled-pen-s-c.webp',
+    sourcePage: 'https://egyptdwa.com/m/29282',
+  },
+  "OZEMPIC 0.25 MG PRE-FILLED PEN": {
+    src: '/images/medicines/ozempic-0-25-mg-pre-filled-pen.webp',
+    sourcePage: 'https://egyptdwa.com/m/271',
+  },
+  "CARBIMAZOLE B.P 2007 5 MG 50 F.C. TABS.": {
+    src: '/images/medicines/carbimazole-b-p-2007-5-mg-50-f-c-tabs.webp',
+    sourcePage: 'https://egyptdwa.com/m/15812',
+  },
+  "PREDNISOLONE 1% EYE DROPS 5 ML": {
+    src: '/images/medicines/prednisolone-1-eye-drops-5-ml.webp',
+    sourcePage: 'https://egyptdwa.com/m/18037',
+  },
+  "SOLU-CORTEF 100MG/2ML VIAL": {
+    src: '/images/medicines/solu-cortef-100mg-2ml-vial.webp',
+    sourcePage: 'https://egyptdwa.com/m/27259',
+  },
+  "KENACORT 4 MG 100 TAB.": {
+    src: '/images/medicines/kenacort-4-mg-100-tab.webp',
+    sourcePage: 'https://egyptdwa.com/m/6838',
+  },
+  "ALLERGYL 2MG/5ML SYRUP 120ML": {
+    src: '/images/medicines/allergyl-2mg-5ml-syrup-120ml.webp',
+    sourcePage: 'https://egyptdwa.com/m/13789',
+  },
+  "HAEMOJET 100 MG  36 S.G.CAPS.": {
+    src: '/images/medicines/haemojet-100-mg-36-s-g-caps.webp',
+    sourcePage: 'https://egyptdwa.com/m/20168',
+  },
+  "CONTRACTUBEX 21 OVERNIGHT INTENSIVE PATCHES": {
+    src: '/images/medicines/contractubex-21-overnight-intensive-patches.webp',
+    sourcePage: 'https://egyptdwa.com/m/16749',
+  },
+  "ANTHELIOS DERMO-PEDIATRICS SPF 50+ LOTION 200 ML": {
+    src: '/images/medicines/anthelios-dermo-pediatrics-spf-50-lotion-200-ml.webp',
+    sourcePage: 'https://egyptdwa.com/m/14208',
+  },
+  "BENZACILLIN 1.2 M.I.U.FOR I.M.INJ VIAL.": {
+    src: '/images/medicines/benzacillin-1-2-m-i-u-for-i-m-inj-vial.webp',
+    sourcePage: 'https://egyptdwa.com/m/15078',
+  },
+  "DULCOLAX 5MG 20 SUGAR COATED TAB..": {
+    src: '/images/medicines/dulcolax-5mg-20-sugar-coated-tab.webp',
+    sourcePage: 'https://egyptdwa.com/m/17952',
+  },
+  "HUMALOG 100I.U./ML (5 CARTRIDGES)": {
+    src: '/images/medicines/humalog-100i-u-ml-5-cartridges.webp',
+    sourcePage: 'https://egyptdwa.com/m/20550',
+  },
+  "BETAMETHASONE DIPROPIONATE 0.05% CREAM 20 GM": {
+    src: '/images/medicines/betamethasone-dipropionate-0-05-cream-20-gm.webp',
+    sourcePage: 'https://egyptdwa.com/m/1447',
+  },
 };
 
 export function getProductPhoto(exactCatalogName: string): ProductPhoto | undefined {
