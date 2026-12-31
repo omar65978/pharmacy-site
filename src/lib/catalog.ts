@@ -124,6 +124,9 @@ export function processMedicines(input: unknown): Medicine[] {
   return input.filter(isMedicineRaw)
     // N/A is explicitly marked by the upstream database; do not list it as an orderable item.
     .filter((raw) => raw.commercial_name_en.trim() && !/\(N\/A\)/i.test(raw.commercial_name_en))
+    // The upstream database keeps withdrawn and illegally imported packs in its list.
+    // They must not be browsable, searchable or linked from a pharmacy site.
+    .filter((raw) => !/\((CANCELLED|ILLEGAL IMPORT)/i.test(raw.commercial_name_en))
     .map(toMedicine)
     .filter((medicine) => {
       if (names.has(medicine.id)) return false;
