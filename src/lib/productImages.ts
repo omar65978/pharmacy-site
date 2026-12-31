@@ -1,11 +1,9 @@
-import { FEATURED_NAMES, getFeatured, type Medicine } from './catalog';
+import { getFeatured, type Medicine } from './catalog';
 
 export interface ProductPhoto {
   src: string;
   sourcePage: string;
 }
-
-type FeaturedName = (typeof FEATURED_NAMES)[number];
 
 /**
  * Curated pack photos only for these exact catalog labels (drug + strength + pack size).
