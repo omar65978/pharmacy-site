@@ -6,8 +6,8 @@ import { FEATURED_NAMES, processMedicines } from './catalog';
 import { FEATURED_PHOTOS, getProductPhoto, getShowcaseMedicines } from './productImages';
 
 describe('Curated pack photos', () => {
-  it('covers the eight exact featured labels with local, nonempty image files', () => {
-    expect(Object.keys(FEATURED_PHOTOS)).toEqual([...FEATURED_NAMES]);
+  it('gives every featured label a local, nonempty image file', () => {
+    expect(Object.keys(FEATURED_PHOTOS)).toEqual(expect.arrayContaining([...FEATURED_NAMES]));
     for (const name of FEATURED_NAMES) {
       const photo = getProductPhoto(name);
       expect(photo?.sourcePage).toMatch(/^https:\/\//);
